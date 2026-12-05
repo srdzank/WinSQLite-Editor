@@ -12,7 +12,7 @@ A lightweight, lightning-fast, and native SQLite database browser built with C++
 
 <br />
 
-[**Download on Microsoft Store**](https://apps.microsoft.com/detail/9NRD3HMXZW41) • [**GitHub Releases**](https://github.com/srdzank/WinSQLite-Editor/releases) • [**Watch Demo**](#video-demo--screenshots) • [**Report Issue**](https://github.com/srdzank/WinSQLite-Editor/issues)
+[**Download on Microsoft Store**](https://apps.microsoft.com/detail/9NRD3HMXZW41) • [**GitHub Releases**](https://github.com/srdzank/WinSQLite-Editor/releases) • [**Watch Demo**](#video-demo) • [**Report Issue**](https://github.com/srdzank/WinSQLite-Editor/issues)
 
 </div>
 
@@ -32,8 +32,8 @@ WinSQLite Editor is a high-performance, native desktop application designed for 
 
 ## Download & Installation
 
-### Option 1: Microsoft Store (Recommended)
-Get automatic silent background updates, easy one-click installation, and support the ongoing independent development of the project.
+### Option 1: Microsoft Store (Recommended — For the Price of an Americano)
+WinSQLite Editor is free and open-source here on GitHub. If it saves you time today, pick up the **Microsoft Store Edition** for roughly the price of a single cup of coffee (~$4–$7) to get **automatic silent background updates**, one-click installation, and directly support independent C++/Qt development.
 
 <a href="https://apps.microsoft.com/detail/9NRD3HMXZW41" target="_blank" rel="noopener noreferrer">
   <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="190" alt="Get it from Microsoft" />
@@ -51,9 +51,7 @@ You can also install WinSQLite Editor directly from your command line:
 
 ```powershell
 winget install WinSQLiteEditor
-```
 
----
 
 ## Edition Comparison
 
